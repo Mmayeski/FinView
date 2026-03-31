@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-sketch-paper text-sketch-black font-body antialiased;
+  }
+}
+
+@layer components {
+  .sketch-border {
+    @apply border-2 border-sketch-black;
+    border-radius: 12px 4px 16px 8px;
+    box-shadow: 2px 3px 0px #1a1a1a;
+  }
+
+  .sketch-border-alt {
+    @apply border-2 border-sketch-black;
+    border-radius: 4px 14px 8px 18px;
+    box-shadow: 2px 3px 0px #1a1a1a;
+  }
+
+  .sketch-divider {
+    border-bottom: 2px dashed #1a1a1a;
+    opacity: 0.2;
+  }
+}
